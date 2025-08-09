@@ -1,0 +1,4 @@
+rootProject.name = 'Tung'
+
+includeBuild 'students'
+includeBuild 'grades'
